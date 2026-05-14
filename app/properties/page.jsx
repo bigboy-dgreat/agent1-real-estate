@@ -2,7 +2,7 @@
 
 import React from 'react'
 import PropertyCard from "@/components/PropertyCard";
-import { properties } from "@/data/properties";
+import { properties } from "@/data/properties"
 
 
 export default function PropertiesPage() {
